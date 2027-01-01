@@ -6,7 +6,7 @@
 
 Measure the input and every Alice port in the computational basis. Encode outcomes by signs. Send the address i maximizing the weighted agreement with the input, using the transition probabilities wᵢⱼ as weights. Conditioned on the input sign, the port signs multiplied by that sign are independent fair signs ξⱼ. The output and reference are now basis states. A match passes the Bell test with probability 1/2 and a mismatch with zero. Therefore
 
-> `4F−1 = s E maxᵢ Σⱼ aᵢⱼ ξⱼ,`
+> 4F−1 = s E maxᵢ Σⱼ aᵢⱼ ξⱼ,
 
 using the [normalized rows](score.md). The maximization can be done by evaluating N weighted sums. This is an entanglement-breaking protocol. Its asymptotic equality is for the vanishing excess above 1/4, well below the fidelity associated with useful entanglement transfer.
 
@@ -16,11 +16,11 @@ For z in real N-space define f(z) = ln(Σᵢ exp(b (az)ᵢ))/b with b = m. The d
 
 Interpolate z = √u ξ + √(1−u) g for independent standard normals g and 0 < u < 1. Differentiating E f(z) and using Gaussian integration by parts gives
 
-> `(1/2) Σⱼ [E ξⱼ ∂ⱼ f(z)/√u − E ∂ⱼ² f(z)].`
+> (1/2) Σⱼ \[E ξⱼ ∂ⱼ f(z)/√u − E ∂ⱼ² f(z)\].
 
 Conditioning on everything except ξⱼ, the first term in brackets is the average of the second derivative over the interval between the two allowed values of zⱼ, by the fundamental theorem of calculus. The second is the endpoint average. Their difference is bounded by 2√u times the largest third derivative on the interval. Along it each weight πᵢ varies by a factor at most exp(4bε), bounded uniformly for large m. Thus after taking expectations the sum in magnitude is at most
 
-> `C b² E Σᵢ πᵢ(z) Σⱼ |aᵢⱼ|³ ≤ C b² ε.`
+> C b² E Σᵢ πᵢ(z) Σⱼ \|aᵢⱼ\|³ ≤ C b² ε.
 
 This use of the common weights avoids multiplying the worst entry by N. All derivatives are bounded for fixed m, so integration to the endpoints follows by continuity. The two expected maxima differ by O(1), negligible compared with √m.
 
