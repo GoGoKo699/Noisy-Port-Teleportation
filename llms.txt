@@ -1,0 +1,12 @@
+# Teleportation with a noisy port address
+
+Can a collective quantum measurement at the sender compensate for a corrupted port selection at the receiver?
+For fixed independent bit errors on the address of a Bell port, the optimal entanglement fidelity tends to one quarter. A measurement in one basis attains the full leading excess over that baseline.
+Bob releases the raw addressed port. He cannot decode the label, correct a state or combine ports. The theorem is about this fixed resource and receiver. It allows any joint sender measurement and counts every trial.
+
+Start with README.md. For assumptions and results see science/README.md.
+- science/score.md — the operator seen by each possible address
+- science/address.md — a matching achievable extreme value
+- learning/README.md — concept map and dependencies. Use learning/bridge.md for the source and example.
+- references/README.md and references/works.json — related results and limits.
+- verification/README.md and verification/check.py — finite checks. Use the proofs for asymptotic claims.

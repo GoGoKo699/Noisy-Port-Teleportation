@@ -1,0 +1,20 @@
+[
+  {
+    "authors": "John Watrous",
+    "title": "The Theory of Quantum Information",
+    "url": "https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf",
+    "contribution": "The 2018 text, Section 6.3.1, explains teleportation and dense coding. Follow the Bell-state contraction first and then replace correction by port selection."
+  },
+  {
+    "authors": "Satoshi Ishizaka and Tohya Hiroshima",
+    "title": "Quantum teleportation scheme by selecting one of multiple output ports",
+    "url": "https://arxiv.org/abs/0901.2975",
+    "contribution": "This is the correction-free teleportation setting. Corruption of the raw classical index replaces each ordinary port score by a mixture."
+  },
+  {
+    "authors": "Ha Eum Kim and Kabgyun Jeong",
+    "title": "Port-based entanglement teleportation via noisy resource states",
+    "url": "https://arxiv.org/abs/2309.01550",
+    "contribution": "Noise in shared resources is physically different from independent bit flips after Alice has selected the label. Here every initial port is ideal."
+  }
+]
